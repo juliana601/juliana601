@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
+<title id="title">Juliana Vargas — JV®</title><desc id="desc">Banner editorial lavanda con el nombre Juliana Vargas y Nox, mascota original del portafolio.</desc>
+<defs><linearGradient id="paper" x2="1" y2="1"><stop stop-color="#F4F0FA"/><stop offset="1" stop-color="#E8DFFA"/></linearGradient></defs>
+<rect width="1000" height="360" rx="12" fill="url(#paper)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="39" font-size="23" font-weight="700" fill="#17151D">JV®</text>
+<text x="966" y="37" font-size="13" text-anchor="end" letter-spacing="2" fill="#7655D9">PORTAFOLIO / 2026</text>
+<path d="M34 58 H966" stroke="#7655D9" stroke-opacity=".28"/>
+<text x="36" y="89" font-size="13" letter-spacing="2.6" font-weight="600" fill="#6345BC">DESARROLLO DE SOFTWARE / COLOMBIA</text>
+<text x="29" y="186" font-size="106" letter-spacing="-5" font-weight="900" fill="#17151D">JULIANA</text>
+<text x="29" y="276" font-size="106" letter-spacing="-5" font-weight="900" fill="#17151D">VARGAS.</text>
+<text x="36" y="301" font-size="15" fill="#4B405B">Desarrollo, creatividad y tecnología.</text>
+<path d="M34 316 H966" stroke="#7655D9" stroke-opacity=".28"/>
+<text x="36" y="340" font-size="12" letter-spacing="2" fill="#6345BC">FRONTEND / BACKEND / CREATIVE DEVELOPMENT</text>
+<text x="966" y="340" text-anchor="end" font-size="12" letter-spacing="2" fill="#6345BC">NOX / 01</text>
+</g>
+<svg x="640" y="70" width="310" height="240" viewBox="0 0 300 285">
+    <defs>
+      <radialGradient id="nox-body" cx="33%" cy="23%" r="82%"><stop stop-color"#70647d"/><stop offset=".43" stop-color"#383044"/><stop offset="1" stop-color"#191624"/></radialGradient>
+      <radialGradient id="nox-face" cx="32%" cy="20%" r="89%"><stop stop-color"#80738a"/><stop offset=".48" stop-color"#41364c"/><stop offset="1" stop-color"#241e30"/></radialGradient>
+      <linearGradient id="nox-wing" x1="0" y1="0" x2=".7" y2="1"><stop stop-color"#ddd0fb"/><stop offset=".36" stop-color"#ad8cdb"/><stop offset="1" stop-color"#51406f"/></linearGradient>
+      <linearGradient id="nox-ear" x2=".8" y2="1"><stop stop-color"#c7a2dc"/><stop offset="1" stop-color"#594267"/></linearGradient>
+      <radialGradient id="nox-iris" cx="35%" cy="32%"><stop stop-color"#e2ecb7"/><stop offset=".62" stop-color"#9dba7c"/><stop offset="1" stop-color"#486d58"/></radialGradient>
+      <radialGradient id="nox-chest"><stop stop-color"#a39aac"/><stop offset="1" stop-color"#55465e"/></radialGradient>
+      <linearGradient id="nox-tail"><stop stop-color"#282333"/><stop offset="1" stop-color"#756382"/></linearGradient>
+      <filter id="nox-shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color"#171122" flood-opacity".26"/></filter>
+    </defs>
+    <g class="nox-tail" fill="none" stroke-linecap"round"><path d="M186 210 C227 247 269 238 264 205 C261 183 235 188 242 203" stroke="#20192d" stroke-width"15"/><path d="M186 208 C227 245 269 236 264 205 C261 183 235 188 242 203" stroke="url(#nox-tail)" stroke-width"11"/><path d="M241 205 Q228 193 245 184 Q255 198 241 205" fill="#a88ac9"/></g>
+    <g class="nox-wing-left" filter="url(#nox-shadow)">
+      <path d="M128 150 C96 96 35 60 13 88 C1 103 27 149 64 165 C36 166 26 189 44 207 C65 229 103 204 136 172 Z" fill="url(#nox-wing)" stroke="#554069" stroke-width"2"/>
+      <path d="M128 159 Q77 120 25 93 M110 157 Q70 149 45 132 M115 171 Q71 177 49 198 M86 181 Q67 184 59 192" stroke="#f4e8ff" opacity=".49" fill="none" stroke-width"1.5"/>
+      <path d="M29 105 Q40 124 52 126 Q46 108 29 105 M58 185 Q77 184 79 194 Q66 205 58 185" fill="#f5eafa" opacity=".43"/>
+    </g>
+    <g class="nox-wing-right" filter="url(#nox-shadow)">
+      <path d="M172 150 C204 96 265 60 287 88 C299 103 273 149 236 165 C264 166 274 189 256 207 C235 229 197 204 164 172 Z" fill="url(#nox-wing)" stroke="#554069" stroke-width"2"/>
+      <path d="M172 159 Q223 120 275 93 M190 157 Q230 149 255 132 M185 171 Q229 177 251 198 M214 181 Q233 184 241 192" stroke="#f4e8ff" opacity=".49" fill="none" stroke-width"1.5"/>
+      <path d="M271 105 Q260 124 248 126 Q254 108 271 105 M242 185 Q223 184 221 194 Q234 205 242 185" fill="#f5eafa" opacity=".43"/>
+    </g>
+    <g class="nox-body-group" filter="url(#nox-shadow)">
+      <path d="M108 197 C94 213 88 243 110 249 C130 254 138 232 131 211 M173 211 C163 234 170 254 190 249 C212 243 206 213 192 197" fill="url(#nox-body)"/>
+      <ellipse cx="150" cy="183" rx="49" ry="60" fill="url(#nox-body)"/>
+      <path d="M128 153 Q150 139 172 153 C191 186 177 219 150 228 C123 219 109 186 128 153" fill="url(#nox-chest)" opacity=".92"/>
+      <path d="M135 170 Q150 181 165 170 M132 186 Q150 197 168 186 M137 204 Q150 212 163 204" fill="none" stroke="#dfc8e6" stroke-width"1.6" opacity=".35" stroke-linecap"round"/>
+      <path d="M113 173 C89 169 83 191 94 210 C103 220 119 214 123 202 M187 173 C211 169 217 191 206 210 C197 220 181 214 177 202" fill="url(#nox-body)"/>
+      <path d="M101 212 l5 -4 M109 215 l4 -5 M191 215 l-4 -5 M199 212 l-5 -4 M103 244 l4 -4 M111 247 l4 -5 M197 244 l-4 -4 M189 247 l-4 -5" fill="none" stroke="#ae96bc" opacity=".63" stroke-width"2" stroke-linecap"round"/>
+    </g>
+    <g class="nox-head" filter="url(#nox-shadow)">
+      <g class="nox-ear-left"><path d="M103 112 C77 85 64 22 85 18 C105 14 130 65 131 91 Z" fill="url(#nox-face)"/><path d="M101 91 Q78 44 87 29 Q104 40 120 88 Z" fill="url(#nox-ear)"/><path d="M88 35 Q99 55 109 84" stroke="#ecd9f5" opacity=".38" stroke-width"2" fill="none"/></g>
+      <g class="nox-ear-right"><path d="M197 112 C223 85 236 22 215 18 C195 14 170 65 169 91 Z" fill="url(#nox-face)"/><path d="M199 91 Q222 44 213 29 Q196 40 180 88 Z" fill="url(#nox-ear)"/><path d="M212 35 Q201 55 191 84" stroke="#ecd9f5" opacity=".38" stroke-width"2" fill="none"/></g>
+      <path d="M105 79 Q113 64 129 61 Q129 52 139 48 Q142 60 151 63 Q163 49 175 55 L171 64 Q191 67 199 80 C215 95 220 126 205 143 Q196 157 175 164 Q150 171 125 164 Q104 157 95 143 C80 126 85 95 105 79" fill="url(#nox-face)"/>
+      <path d="M105 100 Q118 88 134 99 M166 99 Q182 88 195 100" stroke="#a095ad" opacity=".7" stroke-width"3" fill="none" stroke-linecap"round"/>
+      <g class="nox-eyes">
+        <ellipse cx="119" cy="120" rx="21" ry="24" fill="#211c2c"/><ellipse cx="181" cy="120" rx="21" ry="24" fill="#211c2c"/>
+        <ellipse cx="119" cy="120" rx="17.5" ry="20" fill="url(#nox-iris)"/><ellipse cx="181" cy="120" rx="17.5" ry="20" fill="url(#nox-iris)"/>
+        <g class="nox-pupils"><ellipse cx="120" cy="121" rx="9" ry="14" fill="#171b20"/><ellipse cx="180" cy="121" rx="9" ry="14" fill="#171b20"/><circle cx="115" cy="113" r="4.4" fill="#fff"/><circle cx="175" cy="113" r="4.4" fill="#fff"/><circle cx="124" cy="127" r="1.7" fill="#dfeecb"/><circle cx="184" cy="127" r="1.7" fill="#dfeecb"/></g>
+      </g>
+      <path d="M135 144 Q150 135 165 144 Q171 156 150 160 Q129 156 135 144" fill="#625367"/>
+      <path d="M144 143 Q150 139 156 143 Q155 149 150 150 Q145 149 144 143" fill="#211c29"/>
+      <path d="M150 150 Q150 154 145 155 M150 150 Q150 154 155 155" stroke="#241e2e" stroke-width"1.7" stroke-linecap"round" fill="none"/>
+      <g fill="#c1a4d8" opacity=".77"><circle cx="103" cy="144" r="2"/><circle cx="110" cy="147" r="1.5"/><circle cx="197" cy="144" r="2"/><circle cx="190" cy="147" r="1.5"/><path d="M150 76 L154 85 L150 94 L146 85 Z"/></g>
+    </g>
+  </svg>
+</svg>
