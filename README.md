@@ -23,17 +23,7 @@ Soy desarrolladora de software en formación y estudiante de Análisis y Desarro
 
 ---
 
-## 03 / Proyectos seleccionados
-
-| Proyecto | Descripción |
-| :--- | :--- |
-| **[01 — EFFIADMI](https://github.com/juliana601/EFFIADMI)** | Sistema de gestión empresarial para PYMES. Desarrollo de funcionalidades de acceso, inventario y facturación, entre otras. |
-| **[02 — ALQUIPC](https://github.com/juliana601/alquipc)** | Cotizador de alquiler de computadores con reglas de negocio, descuentos y recargos. |
-| **[03 — Portafolio®](https://github.com/juliana601/Portafolio-)** | Portafolio personal en desarrollo con Next.js, identidad editorial violeta, animaciones y una mascota interactiva: Nox. |
-
----
-
-## 04 / Actualmente
+## 03 / Actualmente
 
 Realizo mi etapa práctica mientras fortalezco mis habilidades en desarrollo de software y trabajo en mi portafolio profesional.
 
@@ -42,7 +32,7 @@ Realizo mi etapa práctica mientras fortalezco mis habilidades en desarrollo de 
 <table>
 <tr>
 <td width="76%">
-<h3>05 / Construyamos algo juntos.</h3>
+<h3>04 / Construyamos algo juntos.</h3>
 <p>Diseño, código y curiosidad por aprender.</p>
 <p><a href="https://github.com/juliana601?tab=repositories">Explorar mis repositorios</a></p>
 <p><strong>JV®</strong> · Frontend / Backend</p>
