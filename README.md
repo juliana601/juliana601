@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Juliana Vargas — Desarrollo, creatividad y tecnología. Nox, mascota de mi portafolio." width="100%" />
+  <img src="https://raw.githubusercontent.com/juliana601/juliana601/b57f38e81e3faafe88e467d491e9c445dc9b1b5e/assets/banner-v2.svg" alt="Juliana Vargas — Desarrollo, creatividad y tecnología. Nox, mascota de mi portafolio." width="100%" />
 </p>
 
 ## 01 / Sobre mí
@@ -48,7 +48,7 @@ Realizo mi etapa práctica mientras fortalezco mis habilidades en desarrollo de 
 <p><strong>JV®</strong> · Frontend / Backend</p>
 </td>
 <td width="24%" align="center">
-<img src="./assets/nox.svg" width="150" alt="Nox, criatura fantástica y mascota de mi marca personal" />
+<img src="https://raw.githubusercontent.com/juliana601/juliana601/b57f38e81e3faafe88e467d491e9c445dc9b1b5e/assets/nox-v2.svg" width="150" alt="Nox, criatura fantástica y mascota de mi marca personal" />
 </td>
 </tr>
 </table>
